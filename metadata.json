@@ -1,0 +1,5 @@
+{
+  "name": "PulseAI Trainer",
+  "description": "An intelligent personal trainer application that uses AI to generate personalized workout plans, track progress, and provide real-time feedback. It offers separate dashboards for students and personal trainers with features like AI workout generation, progress analytics, and in-app chat.",
+  "requestFramePermissions": []
+}
