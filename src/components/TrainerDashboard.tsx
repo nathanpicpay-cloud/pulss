@@ -1,4 +1,3 @@
-
 import React, { useState } from 'react';
 import type { Student, Workout, Notification, PastWorkout, ChatMessage } from '../types';
 import { TrainerView } from '../types';
@@ -270,7 +269,7 @@ const AddStudentScreen: React.FC<{ onBack: () => void; onAddStudent: (student: O
                 </select>
                 <select name="level" required className="w-full p-2 border border-gray-300 rounded-md">
                      <option value="Iniciante">Iniciante</option>
-                     <option value="Intermediário">Intermediário</option>
+                     <option value="Intermediário">Intermediante</option>
                      <option value="Avançado">Avançado</option>
                 </select>
                 <button type="submit" className="w-full py-2 bg-cyan-500 text-white font-bold rounded-lg hover:bg-cyan-600">Cadastrar Aluno</button>

@@ -5,6 +5,8 @@ import react from '@vitejs/plugin-react';
 export default defineConfig(({ mode }) => {
     const env = loadEnv(mode, '.', '');
     return {
+      root: 'src', // Set the root to 'src' for Vite to serve from there
+      publicDir: '../public', // Specify the public directory relative to the root
       server: {
         port: 3000,
         host: '0.0.0.0',
@@ -16,8 +18,12 @@ export default defineConfig(({ mode }) => {
       },
       resolve: {
         alias: {
-          '@': path.resolve(__dirname, '.'),
+          '@': path.resolve(__dirname, './src'), // Alias '@' to the new src directory
         }
+      },
+      build: {
+        outDir: '../dist', // Output build files to a 'dist' folder at the project root
+        emptyOutDir: true,
       }
     };
 });

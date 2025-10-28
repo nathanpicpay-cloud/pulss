@@ -1,4 +1,3 @@
-
 import React, { useState, useCallback } from 'react';
 import type { Student, Notification, PastWorkout, ChatMessage } from '../types';
 import { CalendarIcon, MessageIcon } from './Icons';

@@ -1,7 +1,7 @@
-
 import React from 'react';
 import ReactDOM from 'react-dom/client';
 import App from './App';
+import './styles/index.css'; // Import the new global CSS file
 
 const rootElement = document.getElementById('root');
 if (!rootElement) {
