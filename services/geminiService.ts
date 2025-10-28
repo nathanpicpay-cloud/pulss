@@ -2,7 +2,13 @@ import { GoogleGenAI, Type } from "@google/genai";
 import type { Student, Workout } from '../types';
 
 // Use import.meta.env para acessar variáveis de ambiente expostas pelo Vite
-const ai = new GoogleGenAI({ apiKey: import.meta.env.VITE_GEMINI_API_KEY as string });
+const GEMINI_API_KEY = import.meta.env.VITE_GEMINI_API_KEY as string;
+
+if (!GEMINI_API_KEY) {
+    throw new Error("A chave da API do Gemini (VITE_GEMINI_API_KEY) não está definida. Por favor, verifique seu arquivo .env.local.");
+}
+
+const ai = new GoogleGenAI({ apiKey: GEMINI_API_KEY });
 
 export const generateAIWorkout = async (student: Student, frequency: string): Promise<Workout> => {
     try {
