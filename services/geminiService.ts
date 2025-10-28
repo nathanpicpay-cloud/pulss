@@ -1,8 +1,8 @@
-
 import { GoogleGenAI, Type } from "@google/genai";
 import type { Student, Workout } from '../types';
 
-const ai = new GoogleGenAI({ apiKey: process.env.API_KEY as string });
+// Use import.meta.env para acessar variáveis de ambiente expostas pelo Vite
+const ai = new GoogleGenAI({ apiKey: import.meta.env.VITE_GEMINI_API_KEY as string });
 
 export const generateAIWorkout = async (student: Student, frequency: string): Promise<Workout> => {
     try {
